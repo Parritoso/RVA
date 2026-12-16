@@ -1,8 +1,8 @@
 Goals reached: 4
-Elapsed time: 96.701346
-Traveled Distance: 16.514912
-Min distance to obstacles: 0.121609
-Avg distance to obstacles: 0.480000
-Collision penalties: 0
+Elapsed time: 81.101131
+Traveled Distance: 16.331450
+Min distance to obstacles: -inf
+Avg distance to obstacles: -inf
+Collision penalties: 3
 Linear vel penalties: 0
 Angular vel penalties: 0
